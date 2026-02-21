@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crosha WebSite</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+    }
+    body {
+        font-family: arial;
+        margin:0;
+    }
+    header {
+        padding:2%;
+        text-align:center;
+        background-color:rgb(234, 165, 165);
+        color:bisque;
+    }
+
+    .navbar{
+        display:flex;
+
+        justify-content:space-around;
+
+
+
+        background-color: lightpink;
+        /* justify-content: flex-end;
+        flex-wrap: nowrap;
+       align-content: space-between; */
+    }
+    .navbar a:hover{
+        background-color:azure;
+        color:black;
+        cursor: pointer;
+    }
+    .container {
+        display: flex;
+        flex-wrap:wrap;
+    }
+    .side {
+        flex:30px;
+        background-color:lightsteelblue;
+        padding:20px
+        
+    }
+    .main{
+        flex: 70%;
+        background-color: antiquewhite;
+        padding:20px;
+    }
+    .About {
+        background-color: bisque;
+        
+    }
+    footer {
+        padding:10px;
+        text-align:center;
+        background-color:beige;
+    }
+    @media screen and(max-width: 700px){
+        .container, .navbar {
+            flex-direction:column;
+    }
+}
+</style>
+<body>
+    <header>
+        <h2> Eleghant Crosha Works</h2>
+    </header>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <br>
+        <a href="About Us">About Us</a>
+        <br>
+        <a href="#">Contact Us</a>
+    </div>
+    <br>
+    <div class="container">
+       <div class="side">
+        <h2><a href="#">Menu</h2></a>
+        <h5>dashboard</h5>
+        <h5>home</h5>
+        <h5>about</h5>
+        <h5>contact</h5>
+       </div>
+       <div class="main">
+        <img src="/css/myownMedia/knit.jpg" height="100px" width="80px" input="simple">        <img src="/css/myownMedia/knit2.jpg" height="100px" width="80px">
+        <img src="/css/myownMedia/knit3.jpg" height="100px" width="80px">
+        
+
+       <!-- </div> -->
+    <!-- </div> -->
+    <div class="About">
+        <h6 style="color:black"><Stromg><Strong>About Us</Strong></h6>
+        <p>At Crosha, we believe that every product tells a story. Our journey started with a simple idea: to create unique, high-quality, and meaningful products that bring value to our customers’ lives.
+            We are passionate about innovation, design, and customer satisfaction. Whether it’s handcrafted items, fashion accessories, or lifestyle products, we focus on:
+<pre>✨ Premium Quality</pre>
+<pre>💡 Creative Designs</pre>
+<pre>🤝 Customer Happiness</pre>
+<pre>🚀 Continuous Innovation</pre></p>
+    </div>
+    </div>
+    <footer>
+        <p>@2026 all copyrights are reserved</p>
+    </footer>
+</body>
+</html>
